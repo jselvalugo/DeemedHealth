@@ -29,6 +29,6 @@
     "@deemed/test-fixtures": "workspace:*",
     "@node-rs/argon2": "^2.2.1",
     "@types/pg": "^8.23.1",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   }
 }
